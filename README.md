@@ -1,27 +1,10 @@
-# XCZU27DR RFSoC — Board Support Package
+# XCZU27DR RFSoC board support
 
-![The XCZU27DR RFSoC board](board.jpg)
+A bench guide to the **XCZU27DR-FSVE1156-1-I, board revision v1.1**. Each tested interface has a runnable script and a record of what the board returned.
 
-*The board as everything here was tested on it: SMA coax looping the DAC
-outputs back into the ADC inputs, both QSFP28 cages in the middle, gigabit
-Ethernet and the USB-C console down the left side, and a rather serious fan
-over the RFSoC itself.*
+[Run the first JTAG check](jtag/) · [Read the measurements](#what-was-actually-measured) · [Open the schematic](docs/XCZU27DR-v1.1.pdf) · [Inspect the pin map](ZU27DR_v1.1.xdc)
 
-A board support package for the **Xilinx Zynq UltraScale+ RFSoC XCZU27DR**
-(`xczu27dr-fsve1156-1-i`, revision v1.1) — pin map, worked examples, and a page
-of notes per interface, written while bringing the board up one piece at a time.
-
-**Every folder here has scripts you can just run.** Tcl that builds what it
-needs, programs the board over JTAG, exercises the interface and tells you
-plainly whether it worked. Alongside each one is a page covering the pins, the
-registers, and the traps that'll otherwise cost you an afternoon.
-
-The pin map was read off the schematic and checked against a routed build. The
-processor configuration is written out from board parameters in plain Tcl. The
-RF and transceiver designs come from AMD's own IP. You need the board, a JTAG
-cable and Vivado — nothing else.
-
----
+![XCZU27DR board with SMA cables connecting DAC outputs to ADC inputs](board.jpg)
 
 ## What's on the board
 
